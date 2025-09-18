@@ -7,6 +7,7 @@ export default function Index() {
     >
       <Text style={styles.content}>Edit app/index.tsx to edit this screen.123</Text>
       <Text>Hi</Text>
+
     </View>
   );
 }
@@ -15,9 +16,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     justifyContent: "center",
-    flexDirection: "row",
     alignItems: "center",
-    backgroundColor: 'red',
     gap: 10,
   },
   content: {
